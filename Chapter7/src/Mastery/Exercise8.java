@@ -1,9 +1,13 @@
 package Mastery;
 
-public class Exercise8 {
-
-	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+public class Exercise8 
+{
+	private int num1;
+	private int num2;
+	
+	
+	public static void main(String[] args) 
+	{
 
 	}
 
