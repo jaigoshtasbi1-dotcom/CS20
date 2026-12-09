@@ -21,7 +21,6 @@ public class Exercise9
 		//defines colors
 		final String blue = "\u001B[94m";
 		final String green = "\u001B[32m";
-		final String red = "\u001B[31m";
 		final String reset = "\u001B[0m";
 		final String yellow = "\u001B[33m";
 		
@@ -69,4 +68,12 @@ This program determines the number of consonants in a phrase.
 Enter a sentence: Hello Mr Abdalla
 
 There are 9 consonants in your phrase.
+*/
+
+/*
+This program determines the number of consonants in a phrase.
+
+Enter a sentence: I love computer science
+
+There are 11 consonants in your phrase.
 */

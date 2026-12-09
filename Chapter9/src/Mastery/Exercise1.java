@@ -89,3 +89,10 @@ This program randomly generates 25 numbers between 0-99, then sorts them into ev
 The even numbers are: 40, 26, 86, 90, 58, 2, 18, 54, 88, 14, 0, 36, 72, 
 The odd numbers are: 27, 79, 63, 51, 99, 19, 49, 67, 11, 83, 79, 7, 
 */
+
+/*
+This program randomly generates 25 numbers between 0-99, then sorts them into evens and odds
+
+The even numbers are: 90, 8, 72, 16, 46, 58, 92, 44, 32, 2, 52, 
+The odd numbers are: 33, 63, 97, 1, 75, 49, 3, 29, 27, 69, 1, 41, 75, 43, 
+*/
